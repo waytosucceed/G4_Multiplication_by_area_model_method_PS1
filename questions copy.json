@@ -1,0 +1,202 @@
+{
+  "heading": "G4_Multiplication Tables And Input/Output Tables",
+  "topics": [
+    {
+        "heading": "Multiplication Tables And Input/Output Tables",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "At the lighthouse steps, Lina sees this multiplication fact carved on a stone.<br><img width='50%' src='./assests/images/question/1.png'><br>Is this statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "As the children climb higher, another fact appears on the wall.<br><img width='50%' src='./assests/images/question/2.png'><br>Is this statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Inside the lighthouse, Emma and Jake solve this multiplication.<br>Emma says the answer is 78.<br>Jake says the answer is 76.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Emma is correct" },
+      { "text": "Jake is correct" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "As the children climb another step, they solve this multiplication.<br>Lina says the answer is 60.<br>Jake says the answer is 64.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Lina is correct" },
+      { "text": "Jake is correct" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A glowing stone shows this number sentence.<br>7 × ______ = 56<br>Which number goes in the blank?"
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "On the next wall, another number sentence appears.<br>______ × 9 = 81<br>Which number goes in the blank?"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "On the lighthouse wall, four multiplication sentences are carved.<br>Which two give the same product?"
+    ],
+    "options": [
+      { "text": "6 × 7 and 5 × 9" },
+      { "text": "8 × 6 and 4 × 12" },
+      { "text": "9 × 5 and 6 × 8" },
+      { "text": "7 × 8 and 4 × 15" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "As they climb higher, another set appears.<br>Which two give the same product?"
+    ],
+    "options": [
+      { "text": "9 × 7 and 6 × 12" },
+      { "text": "10 × 6 and 5 × 14" },
+      { "text": "8 × 9 and 12 × 6" },
+      { "text": "7 × 5 and 4 × 10" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A stone table shows the following pattern.<br>Complete the table."
+    ],
+    "type": "table",
+    "input": ["Multiply 5","Input","Output","3", "15", "9", "_____","11","_____"],
+    "answer": ["45","55"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Another table appears on the next wall.<br>Complete the table."
+    ],
+    "type": "table",
+    "input": ["Multiply 7","Input","Output","8", "56", "_____", "70","_____","84"],
+    "answer": ["10","12"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Two multiplication sentences appear on a lighthouse door.<br>Which multiplication gives the larger product?"
+    ],
+    "options": [
+      { "text": "14 × 5" },
+      { "text": "9 × 8" },
+      { "text": "Both are equal" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "At the next landing, the children compare two calculations.<br>Which multiplication gives the larger product?"
+    ],
+    "options": [
+      { "text": "12 × 6" },
+      { "text": "15 × 4" },
+      { "text": "Both are equal" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A stone table shows this input–output pattern.<br>Which row contains the error?"
+    ],
+    "options": [
+      { "text": "Input 3 → Output 21" },
+      { "text": "Input 5 → Output 35" },
+      { "text": "Input 8 → Output 54" },
+      { "text": "There is no error" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Another table appears on the wall.<br>Which row contains the error?"
+    ],
+    "options": [
+      { "text": "Input 4 → Output 24" },
+      { "text": "Input 7 → Output 42" },
+      { "text": "Input 9 → Output 56" },
+      { "text": "All rows are correct" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "At the top of the lighthouse, the final table is shown.<br>Which row contains the error?"
+    ],
+    "options": [
+      { "text": "Input 3 → Output 24" },
+      { "text": "Input 4 → Output 48" },
+      { "text": "Input 5 → Output 60" },
+      { "text": "There is no error" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+  "questionNo": 15,
+  "type": "areamodel",
+  "question": "At the final turn, a glowing grid appears. Complete the area model for 56 × 14 and find the total to open the way.",
+  "type": "areamodel",
+  "areaModel": {
+    "colHeaders": ["10", "4"],
+    "rowHeaders": ["50", "6"],
+    "equation": "56 × 14 = ______"
+  },
+  "answer": ["500", "200", "60", "24", "784"]
+}
+]
+
+
+      }
+  ]
+}

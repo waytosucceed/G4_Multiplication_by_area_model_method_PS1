@@ -1,0 +1,210 @@
+{
+  "heading": "G4_Multiplication By The Area Model Method",
+  "topics": [
+    {
+        "heading": "Multiplication By The Area Model Method",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "At the library’s entrance, Mia uses the area model to solve: 3 × 14.<br>She says the two rectangular areas are:<br>30 and 16.<br>Is Mia correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A statue nearby whispers a clue for 4 × 28<br>Aria completes the area model and says the rectangle areas are:<br>80 and 32. Is Aria correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Near the wooden bench, Mia solves 5 × 16 using the area model.<br>She says the two rectangular areas are 40 and 30, and the total is 70.<br>Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Behind an old tree, a stone marker blocks the path.<br>Aria solves 27 × 6 using the area model.<br>She says the two rectangular areas are 120 and 6, and the total is 126.<br>Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A hanging lantern glows softly. To light the next lantern, Mia must complete the area model for 4 × 45.<br>Fill in the missing areas labelled P and Q."
+    ],
+    "options": [
+      { "text": "P = 120, Q = 10" },
+      { "text": "P = 160, Q = 20" },
+      { "text": "P = 180, Q = 15" },
+      { "text": "P = 140, Q = 25" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The path ahead is tangled with vines. They will only move aside if Aria completes the area model for 6 × 36.<br>Fill in the missing boxes labelled P, Q, and R<br>Which option shows the correct values of P, Q, and R?"
+    ],
+    "options": [
+      { "text": "P = 180, Q = 36, R = 216" },
+      { "text": "P = 160, Q = 36, R = 196" },
+      { "text": "P = 180, Q = 30, R = 210" },
+      { "text": "P = 200, Q = 36, R = 236" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Aria and Mia reach a narrow bridge.<br>A glowing grid carved into the stone, showing two rectangles.<br>Which multiplication sentence matches this area model?"
+    ],
+    "options": [
+      { "text": "3 × 10" },
+      { "text": "3 × 6" },
+      { "text": "3 × 16" },
+      { "text": "3 × 18" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Further ahead, a large stone tablet blocks the path.<br>The tablet shows a four-rectangle grid, split into tens and ones<br>Which multiplication sentence matches this area model?"
+    ],
+    "options": [
+      { "text": "15 × 10" },
+      { "text": "15 × 5" },
+      { "text": "15 × 15" },
+      { "text": "20 × 10" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Aria and Mia reach a wide clearing in the Number Forest.<br>A stone grid split into four rectangles is carved into the ground, but one value is wrong.<br>Which partial product does NOT match the area model for 29 × 31 ?"
+    ],
+    "options": [
+      { "text": "20 × 30 = 600" },
+      { "text": "20 × 1 = 12" },
+      { "text": "9 × 30 = 270" },
+      { "text": "9 × 1 = 9" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A stone gate blocks the next path. The grid on the gate is divided using tens and ones, but one rectangle is incorrect.<br>Which partial product does NOT match the area model for 12 × 35?"
+    ],
+    "options": [
+      { "text": "10 × 30 = 3,000" },
+      { "text": "10 × 5 = 50" },
+      { "text": "2 × 30 = 60" },
+      { "text": "2 × 5 = 10" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A wooden bridge appears with a grid carved into its surface.<br>One rectangle shows an incorrect value.<br>Which partial product does NOT match the area model for 26 × 13 ?"
+    ],
+    "options": [
+      { "text": "20 × 10 = 200" },
+      { "text": "20 × 3 = 60" },
+      { "text": "6 × 10 = 60" },
+      { "text": "6 × 3 = 21" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A stone slab shows a grid split into four rectangles.<br>Complete the area model for 51 × 14 to move forward."
+    ],
+    "type": "areamodel",
+  "areaModel": {
+    "colHeaders": ["10", "4"],
+    "rowHeaders": ["50", "1"],
+    "equation": "51 × 14 = ______"
+  },
+  "answer": ["500", "200", "10", "4", "714"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The path lights up with a large grid divided into tens and ones.<br>Complete the missing parts of the model and find the total of 59 × 16."
+    ],
+    "type": "areamodel",
+  "areaModel": {
+    "colHeaders": ["10", "6"],
+    "rowHeaders": ["50", "9"],
+    "equation": "59 × 16 = ______"
+  },
+  "answer": ["500", "300", "90", "54", "944"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A heavy gate displays a grid with four large rectangles.<br>To move forward, the full grid must be completed correctly.<br>Fill in the missing rectangle values and find the total of 66 × 31."
+    ],
+    "type": "areamodel",
+  "areaModel": {
+    "colHeaders": ["30", "1"],
+    "rowHeaders": ["60", "6"],
+    "equation": "66 × 31 = ______"
+  },
+  "answer": ["1800", "600", "180", "6", "2046"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "At the final turn, a glowing grid appears.<br>Complete the area model for 56 × 14 and find the total to open the way."
+    ],
+    "type": "areamodel",
+  "areaModel": {
+    "colHeaders": ["10", "4"],
+    "rowHeaders": ["50", "6"],
+    "equation": "56 × 14 = ______"
+  },
+  "answer": ["500", "200", "60", "24", "784"]
+  }
+]
+
+
+      }
+  ]
+}
